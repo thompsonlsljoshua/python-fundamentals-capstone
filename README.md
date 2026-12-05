@@ -23,8 +23,7 @@ Rows are processed in order. A missing project cost is replaced with the mean of
 - Project 9: 2,210,312.50
 
 ## Tasks and results
-| Task | What it does | Result |
-|---|---|---|
+ Task | What it does | Result 
 1. Create and save three DataFrames | 3 CSV files |
 2. Fill missing costs | 2 values filled |
 3. Split name into first and last name | 2 new columns |
