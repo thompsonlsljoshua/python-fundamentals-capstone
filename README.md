@@ -35,5 +35,11 @@ Rows are processed in order. A missing project cost is replaced with the mean of
 9.  Total project cost per employee | `TotalProjCost`; highest is Nina, 9,500,000 |
 10. Cities containing "o" | London and Newyork rows |
 
+## Results
+The notebook completes all 10 tasks: filling missing costs, splitting names, merging the three datasets, applying bonus and designation rules, and totalling project cost per employee.
+- Total bonus on finished projects: 632,625
+- Highest total project cost: Nina, 9,500,000
+
 ## Tools
 Python, pandas, NumPy, Jupyter Notebook
+
